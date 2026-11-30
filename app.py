@@ -13,11 +13,11 @@ st.set_page_config(
     page_title="Pennywise | Expense Tracker",
     page_icon="💸",
     layout="wide",
-    initial_sidebar_state="expanded",
+    initial_sidebar_state="collapsed",
 )
 
 # ---------- Styling ----------
-st.markdown("""
+st.markdown("""  
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
 html, body, [class*="css"] { font-family: 'DM Sans', sans-serif; }
